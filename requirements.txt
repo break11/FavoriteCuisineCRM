@@ -1,0 +1,7 @@
+sqlalchemy[asyncio]
+asyncpg
+fastapi
+pydantic
+alembic
+psycopg2-binary
+uvicorn[standard]
