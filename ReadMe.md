@@ -55,7 +55,6 @@
 
 В корне проекта выполнить:
 
-```bash
 docker compose up
 
 
@@ -88,4 +87,4 @@ docker exec -it crm_test-web-1 bash
 
 Если периодически появляется ошибка: KeyError: 'ContainerConfig'
 
-— необходимо использовать docker-compose v2 (CLI plugin), доступный как: docker composeА не: docker-compose
+— необходимо использовать docker-compose v2 (CLI plugin), доступный как: docker compose а не: docker-compose
